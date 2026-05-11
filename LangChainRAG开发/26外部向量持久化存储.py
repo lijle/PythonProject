@@ -34,6 +34,7 @@ vector_store.delete(["id2","id1"])
 # 检索 返回类型list[Document]
 result = vector_store.similarity_search(
     query="Python是不是简单易学呀",
-    k=3
+    k=3,
+    filter={"source": "黑马程序员"}
 )
 print(result)
